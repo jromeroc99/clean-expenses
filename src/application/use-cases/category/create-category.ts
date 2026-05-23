@@ -3,7 +3,7 @@ import { Color } from "../../../domain/value-objects/color.js"
 import { AppError } from "../../errors.js"
 import { CategoryRepository } from "../../ports/category-repository.js"
 import { UserRepository } from "../../ports/user-repository.js"
-import { fail, Result } from "../../../shared/result.js"
+import { Result } from "../../../shared/result.js"
 
 interface CreateCategoryInput {
     idUser: number

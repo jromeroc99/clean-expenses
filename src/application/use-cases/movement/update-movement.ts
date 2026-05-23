@@ -1,7 +1,6 @@
 import { Movement } from "../../../domain/entities/movement.js"
 import { AppError } from "../../errors.js"
 import { MovementRepository } from "../../ports/movement-repository.js"
-import { BankRepository } from "../../ports/bank-repository.js"
 import { Result } from "../../../shared/result.js"
 
 interface UpdateMovementInput {

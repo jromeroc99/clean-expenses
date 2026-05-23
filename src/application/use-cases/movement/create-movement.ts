@@ -3,7 +3,7 @@ import { AppError } from "../../errors.js"
 import { MovementRepository } from "../../ports/movement-repository.js"
 import { BankRepository } from "../../ports/bank-repository.js"
 import { CategoryRepository } from "../../ports/category-repository.js"
-import { fail, Result } from "../../../shared/result.js"
+import { Result } from "../../../shared/result.js"
 
 interface CreateMovementInput {
     idCategory: number
