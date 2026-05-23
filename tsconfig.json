@@ -8,7 +8,7 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "outDir": "dist",
-    "rootDir": ".",
+    "rootDir": "src",
     "declaration": true,
     "sourceMap": true,
     "removeComments": false,
@@ -21,6 +21,6 @@
     "noUnusedParameters": true,
     "noImplicitReturns": true,
   },
-  "include": ["src/**/*.ts", "main.ts"],
+  "include": ["src/**/*.ts"],
   "exclude": ["node_modules", "dist", "tests"]
 }
