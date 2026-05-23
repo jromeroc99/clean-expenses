@@ -28,7 +28,6 @@ export class CreateBank {
             idUser: input.idUser,
             name: input.name,
             initialBalance: input.initialBalance,
-            currentBalance: input.initialBalance,
             color: new Color(input.color),
             createdAt: new Date(),
             updatedAt: new Date(),

@@ -14,7 +14,6 @@ interface UpdateMovementInput {
 export class UpdateMovement {
     constructor(
         private movementRepository: MovementRepository,
-        private bankRepository: BankRepository,
     ) {}
 
     async execute(input: UpdateMovementInput): Promise<Result<void, AppError>> {
