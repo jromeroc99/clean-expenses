@@ -5,7 +5,6 @@ interface BankProps {
     idUser: number
     name: string
     initialBalance: number
-    currentBalance: number
     color: Color
     createdAt: Date
     updatedAt: Date
@@ -16,7 +15,6 @@ export class Bank {
     idUser: number
     name: string
     initialBalance: number
-    currentBalance: number
     color: Color
     createdAt: Date
     updatedAt: Date
@@ -27,7 +25,6 @@ export class Bank {
         this.idUser = props.idUser
         this.name = props.name
         this.initialBalance = props.initialBalance
-        this.currentBalance = props.currentBalance
         this.color = props.color
         this.createdAt = props.createdAt
         this.updatedAt = props.updatedAt
